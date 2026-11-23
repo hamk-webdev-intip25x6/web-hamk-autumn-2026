@@ -1,0 +1,8 @@
+<h1>Image Upload</h1>
+<form method = "post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Upload</button>
+</form>
+
+<p><a href="{% url 'gallery:index' %}">Go back to main page</a></p>
