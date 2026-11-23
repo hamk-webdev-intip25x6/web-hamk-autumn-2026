@@ -31,6 +31,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'guestbook.apps.GuestbookConfig',
     'account.apps.AccountConfig',
     'dictionary.apps.DictionaryConfig',
     'hello.apps.HelloConfig',
@@ -116,6 +117,7 @@ USE_TZ = True
 # Login and logout redirects
 LOGIN_REDIRECT_URL = 'home'
 LOGOUT_REDIRECT_URL = 'home'
+LOGIN_REQUIRED = 'login'
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
